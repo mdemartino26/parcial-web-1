@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Contactanos en Cinestro" />
+    <meta name="keywords" content="terror, cine, horror, FX" />
+    <meta name="author" content="Marianela De Martino" />
+    <link rel="stylesheet" href="../css/styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Creepster&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/styles.css" />
+    <title>Cinestro</title>
+  </head>
+  <body>
+    <header>
+      <a href="../index.html" class="logo">
+        <img src="../img/logo.png" alt="Logo de cinestro" width="50px"
+      /></a>
+
+      <!--Navegacion de la página-->
+    <nav class="nav-general">
+      <ul class="navegacion">
+        <li class="item-con-submenu">
+          <a href="./notas.html">Nuestras notas</a>
+          <ul class="submenu">
+            <li><a href="./notas.html#novedades">Novedades</a></li>
+            <li><a href="./notas.html#popular">Popular</a></li>
+            <li><a href="./notas.html#clasicos">Clásicos</a></li>
+          </ul>
+        </li>
+        <li><a href="./sobre-nosotros.html">Sobre nosotros</a></li>
+        <li>
+          <a href="https://www.imdb.com/es/chart/movie/in0000112/">
+            <abbr title="Internet Movie Database">IMDB</abbr>: más populares
+          </a>
+          </td>
+        <li><a href="./contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+    </header>
+
+    <main>
+      <h1>Contactate con Cinestro</h1>
+      <p id="texto-contacto">
+        ¿Tenés alguna sugerencia, querés publicitar o escribir con nosotros?
+        Dejanos tu mensaje.
+      </p>
+
+      <form action="#" method="POST" class="formulario-contacto">
+        <div class="grupo-control">
+          <label for="nombre">Nombre:</label>
+          <input
+            type="text"
+            id="nombre"
+            name="nombre"
+            placeholder="ingresá tu nombre"
+            class="campo-entrada"
+            required
+          />
+        </div>
+
+        <div class="grupo-control">
+          <label for="apellido">Apellido:</label>
+          <input
+            type="text"
+            id="apellido"
+            name="apellido"
+            placeholder="ingresá tu apellido"
+            class="campo-entrada"
+            required
+          />
+        </div>
+
+        <div class="grupo-control">
+          <label for="email">Correo electrónico:</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="ingresá tu email"
+            class="campo-entrada"
+            required
+          />
+        </div>
+
+        <div class="grupo-control">
+          <legend>Género</legend>
+
+          <label class="etiqueta-radio"
+            >Femenino
+            <input
+              type="radio"
+              name="genero"
+              id="femenino"
+              value="femenino"
+              checked
+            />
+          </label>
+
+          <label class="etiqueta-radio"
+            >Masculino
+            <input
+              type="radio"
+              name="genero"
+              id="masculino"
+              value="masculino"
+            />
+          </label>
+
+          <label class="etiqueta-radio"
+            >No binario
+            <input
+              type="radio"
+              name="genero"
+              id="nobinario"
+              value="nobinario"
+            />
+          </label>
+        </div>
+
+        <div class="grupo-control">
+          <legend>Como nos conociste</legend>
+
+          <select name="medio[]" class="campo-seleccion" multiple size="4">
+            <optgroup label="Internet">
+              <option value="instagram">Instagram</option>
+              <option value="tiktok">Tiktok</option>
+            </optgroup>
+
+            <optgroup label="presencial">
+              <option value="amigos">Amigos</option>
+              <option value="evento">Evento</option>
+            </optgroup>
+          </select>
+        </div>
+
+        <div class="grupo-control">
+          <label for="pelicula-favorita"
+            >Película de terror favorita (Sugerencia):</label
+          >
+          <input
+            type="text"
+            id="pelicula-favorita"
+            name="pelicula_favorita"
+            list="peliculas-terror"
+            class="campo-entrada"
+            placeholder="Escribí o seleccioná una película"
+          />
+          <datalist id="peliculas-terror">
+            <option value="Scream 7"></option>
+            <option value="Forbidden Fruits"></option>
+            <option value="Exterminio: El templo de huesos"></option>
+            <option value="Boda Sangrienta"></option>
+            <option value="El Exorcista"></option>
+          </datalist>
+        </div>
+
+        <div class="grupo-control">
+          <label for="asunto">Asunto:</label>
+          <input
+            type="text"
+            id="asunto"
+            name="asunto"
+            class="campo-entrada"
+            required
+          />
+        </div>
+
+        <div class="grupo-control">
+          <label for="mensaje">Mensaje:</label>
+          <textarea
+            id="mensaje"
+            name="mensaje"
+            class="campo-texto"
+            required
+          ></textarea>
+        </div>
+
+        <div class="grupo-botones">
+          <button type="submit" class="btn-enviar">Enviar mensaje</button>
+          <input type="reset" value="Borrar formulario" class="btn-borrar" />
+        </div>
+      </form>
+      <div class="reproductor-fijo">
+        <p class="reproductor-titulo">Ambiente Cinestro</p>
+        <audio controls src="../audio/jaws.mp3" autoplay>
+          Tu navegador no soporta el elemento de audio.
+        </audio>
+      </div>
+    </main>
+
+    <footer>
+      <hr />
+      <p>Todos los derechos reservados. Cinestro 2026.</p>
+      <nav>
+        <ul>
+          <li>
+            <a href="https://www.instagram.com/cinestro.lab/">Instagram</a>
+          </li>
+        </ul>
+      </nav>
+    </footer>
+  </body>
+</html>

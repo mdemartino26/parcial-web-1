@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Una revista Argentina sobre el genero de terror en el cine" />
+  <meta name="keywords" content="terror, cine, horror, FX" />
+  <meta name="author" content="Marianela De Martino" />
+  <link rel="stylesheet" href="../css/styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Creepster&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="../css/styles.css" />
+  <title>Cinestro</title>
+</head>
+
+<body>
+  <header>
+    <a href="../index.html" class="logo">
+      <img src="../img/logo.png" alt="Logo de cinestro" width="50px" /></a>
+
+    <!--Navegacion de la página-->
+    <nav class="nav-general">
+      <ul class="navegacion">
+        <li class="item-con-submenu">
+          <a href="./notas.html">Nuestras notas</a>
+          <ul class="submenu">
+            <li><a href="./notas.html#novedades">Novedades</a></li>
+            <li><a href="./notas.html#popular">Popular</a></li>
+            <li><a href="./notas.html#clasicos">Clásicos</a></li>
+          </ul>
+        </li>
+        <li><a href="./sobre-nosotros.html">Sobre nosotros</a></li>
+        <li>
+          <a href="https://www.imdb.com/es/chart/movie/in0000112/">
+            <abbr title="Internet Movie Database">IMDB</abbr>: más populares
+          </a>
+          </td>
+        <li><a href="./contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="descrip-nota">
+    <!--Aside con las ultimas notas escritas-->
+
+    <aside id="articulos-anteriores">
+      <ul>
+        <li class="nota-anterior">
+          <a href="descrip-nota.html">
+            <h4>Nota anterior</h4>
+            <img src="../img/scream7.jpg" alt="Logo de cinestro" class="img-nota" />
+          </a>
+        </li>
+        <li class="nota-anterior">
+          <a href="descrip-nota.html">
+            <h4>Nota anterior</h4>
+            <img src="../img/forbidden-fruits.jpg" alt="Logo de cinestro" class="img-nota" />
+          </a>
+        </li>
+        <li class="nota-anterior">
+          <a href="descrip-nota.html">
+            <h4>Nota anterior</h4>
+            <img src="../img/boda-sangrienta.png" alt="Logo de cinestro" class="img-nota" />
+          </a>
+        </li>
+      </ul>
+    </aside>
+
+    <section id="nota">
+      <h2>
+        Cuando hablamos de <span>“cine de terror”</span>, ¿a qué nos
+        referimos?
+      </h2>
+      <p>
+        Desde slashers hasta terror psicológico, este género tiene muchas
+        formas.
+      </p>
+
+      <h3><strong>SLASHER </strong></h3>
+      <p>
+        Es uno de los subgéneros más populares del terror y se dice que tuvo
+        sus orígenes en los años 60 con
+        <strong>Psicosis de Hitchcock</strong>. En las décadas 70 y 80, con
+        películas como
+        <strong> La masacre de Texas, Halloween y Viernes 13</strong> se
+        popularizó entre públicos masivos. Este auge se vincula con el
+        sensacionalismo alrededor de los asesinos seriales en esa época.
+      </p>
+      <p>
+        Pero así como todo sube, tiene que caer… Esto no fue la excepción. El
+        género fue explotado por las productoras y el público perdió el
+        interés de a poco. <em>Hasta que… </em>
+      </p>
+
+      <h3><strong>META-SLASHER </strong></h3>
+
+      <p>
+        La saga de <strong>Scream</strong> es su mayor ejemplo. Una película
+        de terror que incluye otras películas del mismo género en su universo,
+        totalmente autoconsciente de las “reglas” impuestas en este género.
+      </p>
+      <p>Algunas de estas son:</p>
+      <div class="lista-reglas">
+      <ol class="descrip-lista">
+        <li>Protagonistas jóvenes</li>
+        <li>Nunca decir “ahora vuelvo”</li>
+        <li>No separarse del grupo</li>
+        <li>Una <em>Final Girl (o Boy,</em>aunque menos recurrente)</li>
+      </ol>
+      </div>
+      <p>
+        Muchas de las sagas de slasher fueron retomadas para la producción de
+        nuevas películas en los últimos años.
+      </p>
+
+      <video controls poster="../img/poster-video.jpg" class="video-centrado" src="../video/scream1996.mp4" >
+        Tu navegador no soporta el elemento de video.
+      </video>
+
+      <h3><strong>PARANORMAL </strong></h3>
+
+      <p>
+        El miedo de algo incorpóreo acechando no es algo clásico del terror.
+        Fantasmas, demonios y posesiones son lo que caracteriza a este
+        subgénero del terror con algunos clásicos conocidos como la saga de
+        <strong>Actividad Paranormal, Poltergeist y El Exorcista</strong>.
+      </p>
+
+      <figure>
+        <img src="../img/el-exorcista.jpg" alt="Poster de la pelicula El exorcista" width="200px" />
+        <figcaption>Poster de la pelicula el exorcista</figcaption>
+      </figure>
+      <p>
+        Cuando no se sabe el origen del mal, suele ser más escalofriante la
+        historia. En las últimas décadas, el subgénero encontró un nuevo
+        formato de contar historias con el uso del
+        <em>“found footage”</em>(contenido encontrado) que suele mostrar las
+        imágenes grabadas por cámaras de seguridad o los mismos protagonistas.
+      </p>
+    </section>
+
+    <div class="reproductor-fijo">
+      <p class="reproductor-titulo">Ambiente Cinestro</p>
+      <audio controls src="../audio/jaws.mp3" autoplay>
+        Tu navegador no soporta el elemento de audio.
+      </audio>
+    </div>
+  </main>
+
+  <footer>
+    <hr />
+    <p>Todos los derechos reservados. Cinestro 2026.</p>
+
+    <nav>
+      <ul>
+        <li>
+          <a href="https://www.instagram.com/cinestro.lab/">Instagram</a>
+        </li>
+      </ul>
+    </nav>
+  </footer>
+</body>
+
+</html>
